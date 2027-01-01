@@ -1,7 +1,7 @@
 {
   "schema": "pb-settled-alt-multis/v1",
   "from": "2026-12-20",
-  "source": "https://court-kingz.com/api/court-kings/scorecard",
+  "source": "Playbook",
   "dates": [
     "2026-12-26",
     "2026-12-27",
@@ -25,7 +25,10 @@
       "finalStat": 2,
       "grade": "hit",
       "odds": 1.22,
-      "oddsSource": "Court Kingz saved pregame scorecard, 26 Dec 2026",
+      "oddsSource": "Playbook saved results",
+      "opponent": "WAS",
+      "finalScoreLabel": "POR 113 · WAS 123 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-26|401910187|toumanicamara|fg3m|over|1.5"
     },
     {
@@ -43,6 +46,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "UTA",
+      "finalScoreLabel": "IND 118 · UTA 114 (Final)",
+      "openingLine": 7.5,
       "id": "2026-12-26|401910189|andrewnembhard|ast|over|5.5"
     },
     {
@@ -60,6 +66,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "CHI",
+      "finalScoreLabel": "DET 115 · CHI 106 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-26|401910192|duncanrobinson|fg3m|over|1.5"
     },
     {
@@ -77,6 +86,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "DAL",
+      "finalScoreLabel": "PHX 109 · DAL 117 (Final)",
+      "openingLine": 29.5,
       "id": "2026-12-26|401910193|devinbooker|pts|over|20.5"
     },
     {
@@ -94,6 +106,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "LAC",
+      "finalScoreLabel": "MEM 122 · LAC 100 (Final)",
+      "openingLine": 26.5,
       "id": "2026-12-26|401910194|cedriccoward|pr|over|19.5"
     },
     {
@@ -111,6 +126,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "OKC",
+      "finalScoreLabel": "OKC 119 · HOU 102 (Final)",
+      "openingLine": 20.5,
       "id": "2026-12-27|401910195|kevindurant|pts|over|14.5"
     },
     {
@@ -128,6 +146,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "WAS",
+      "finalScoreLabel": "WAS 104 · CLE 123 (Final)",
+      "openingLine": 8.5,
       "id": "2026-12-27|401910196|evanmobley|reb|over|5.5"
     },
     {
@@ -145,6 +166,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "WAS",
+      "finalScoreLabel": "WAS 104 · CLE 123 (Final)",
+      "openingLine": 6.5,
       "id": "2026-12-27|401910196|jamesharden|ast|over|4.5"
     },
     {
@@ -162,6 +186,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "WAS",
+      "finalScoreLabel": "WAS 104 · CLE 123 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-27|401910196|jamesharden|fg3m|over|1.5"
     },
     {
@@ -179,6 +206,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "MIL",
+      "finalScoreLabel": "MIL 92 · ORL 113 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-27|401910199|tristandasilva|fg3m|over|1.5"
     },
     {
@@ -196,6 +226,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "POR",
+      "finalScoreLabel": "POR 97 · DET 104 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-27|401910201|duncanrobinson|fg3m|over|1.5"
     },
     {
@@ -213,6 +246,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "DEN",
+      "finalScoreLabel": "IND 102 · DEN 125 (Final)",
+      "openingLine": 7.5,
       "id": "2026-12-27|401910203|andrewnembhard|ast|over|5.5"
     },
     {
@@ -230,6 +266,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "CLE",
+      "finalScoreLabel": "CLE 120 · BOS 134 (Final)",
+      "openingLine": 26.5,
       "id": "2026-12-28|401910208|jaysontatum|pts|over|18.5"
     },
     {
@@ -247,6 +286,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "ORL",
+      "finalScoreLabel": "ORL 79 · CHA 102 (Final)",
+      "openingLine": 27.5,
       "id": "2026-12-29|401910212|nazreid|pr|over|19.5"
     },
     {
@@ -264,6 +306,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "ORL",
+      "finalScoreLabel": "ORL 79 · CHA 102 (Final)",
+      "openingLine": 30.5,
       "id": "2026-12-29|401910212|nazreid|pra|over|21.5"
     },
     {
@@ -281,6 +326,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "ORL",
+      "finalScoreLabel": "ORL 79 · CHA 102 (Final)",
+      "openingLine": 7.5,
       "id": "2026-12-29|401910212|nazreid|reb|over|5.5"
     },
     {
@@ -298,6 +346,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "MIA",
+      "finalScoreLabel": "MIA 99 · DAL 115 (Final)",
+      "openingLine": 36.5,
       "id": "2026-12-29|401910214|cooperflagg|pr|over|29.5"
     },
     {
@@ -315,6 +366,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "MEM",
+      "finalScoreLabel": "SAS 123 · MEM 104 (Final)",
+      "openingLine": 11.5,
       "id": "2026-12-29|401910215|victorwembanyama|reb|over|8.5"
     },
     {
@@ -332,6 +386,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "HOU",
+      "finalScoreLabel": "HOU 113 · LAL 131 (Final)",
+      "openingLine": 3.5,
       "id": "2026-12-29|401910219|lukadoncic|fg3m|over|2.5"
     },
     {
@@ -349,6 +406,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "HOU",
+      "finalScoreLabel": "HOU 113 · LAL 131 (Final)",
+      "openingLine": 44.5,
       "id": "2026-12-29|401910219|lukadoncic|pra|over|33.5"
     },
     {
@@ -366,6 +426,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "NOP",
+      "finalScoreLabel": "NOP 97 · DET 115 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-30|401910220|duncanrobinson|fg3m|over|1.5"
     },
     {
@@ -383,6 +446,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "CHI",
+      "finalScoreLabel": "BOS 115 · CHI 100 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-30|401910222|paulgeorge|fg3m|over|1.5"
     },
     {
@@ -400,6 +466,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "PHI",
+      "finalScoreLabel": "PHI 117 · PHX 123 (Final)",
+      "openingLine": 34.5,
       "id": "2026-12-30|401910223|devinbooker|pa|over|24.5"
     },
     {
@@ -417,6 +486,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "PHI",
+      "finalScoreLabel": "PHI 117 · PHX 123 (Final)",
+      "openingLine": 32.5,
       "id": "2026-12-30|401910223|devinbooker|pr|over|24.5"
     },
     {
@@ -434,6 +506,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "PHI",
+      "finalScoreLabel": "PHI 117 · PHX 123 (Final)",
+      "openingLine": 28.5,
       "id": "2026-12-30|401910223|devinbooker|pts|over|19.5"
     },
     {
@@ -451,6 +526,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "UTA",
+      "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+      "openingLine": 33.5,
       "id": "2026-12-30|401910224|jalenbrunson|pa|over|24.5"
     },
     {
@@ -468,6 +546,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "UTA",
+      "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+      "openingLine": 36.5,
       "id": "2026-12-30|401910224|jalenbrunson|pra|over|28.5"
     },
     {
@@ -485,6 +566,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "UTA",
+      "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+      "openingLine": 26.5,
       "id": "2026-12-30|401910224|jalenbrunson|pts|over|18.5"
     },
     {
@@ -502,6 +586,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "UTA",
+      "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+      "openingLine": 38.5,
       "id": "2026-12-30|401910224|karlanthonytowns|pra|over|27.5"
     },
     {
@@ -519,6 +606,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "UTA",
+      "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+      "openingLine": 16.5,
       "id": "2026-12-30|401910224|karlanthonytowns|ra|over|11.5"
     },
     {
@@ -536,6 +626,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "UTA",
+      "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+      "openingLine": 12.5,
       "id": "2026-12-30|401910224|karlanthonytowns|reb|over|8.5"
     },
     {
@@ -553,6 +646,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "GSW",
+      "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+      "openingLine": 28.5,
       "id": "2026-12-30|401910225|alperensengun|pa|over|19.5"
     },
     {
@@ -570,6 +666,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "GSW",
+      "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+      "openingLine": 30.5,
       "id": "2026-12-30|401910225|alperensengun|pr|over|24.5"
     },
     {
@@ -587,6 +686,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "GSW",
+      "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+      "openingLine": 40.5,
       "id": "2026-12-30|401910225|alperensengun|pra|over|29.5"
     },
     {
@@ -604,6 +706,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "GSW",
+      "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+      "openingLine": 23.5,
       "id": "2026-12-30|401910225|alperensengun|pts|over|16.5"
     },
     {
@@ -621,6 +726,9 @@
       "grade": "miss",
       "odds": null,
       "oddsSource": null,
+      "opponent": "ATL",
+      "finalScoreLabel": "MIL 111 · ATL 128 (Final)",
+      "openingLine": 2.5,
       "id": "2026-12-31|401910227|tylerherro|fg3m|over|1.5"
     },
     {
@@ -638,6 +746,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "LAC",
+      "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+      "openingLine": 27.5,
       "id": "2026-12-31|401910228|jamesharden|pa|over|19.5"
     },
     {
@@ -655,6 +766,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "LAC",
+      "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+      "openingLine": 32.5,
       "id": "2026-12-31|401910228|jamesharden|pra|over|23.5"
     },
     {
@@ -672,6 +786,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "LAC",
+      "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+      "openingLine": 19.5,
       "id": "2026-12-31|401910228|jamesharden|pts|over|13.5"
     },
     {
@@ -689,6 +806,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "NOP",
+      "finalScoreLabel": "LAL 116 · NOP 111 (Final)",
+      "openingLine": 4.5,
       "id": "2026-12-31|401910232|lukadoncic|fg3m|over|3.5"
     },
     {
@@ -706,6 +826,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "PHX",
+      "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+      "openingLine": 31.5,
       "id": "2026-12-31|401910234|jalenbrunson|pa|over|24.5"
     },
     {
@@ -723,6 +846,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "PHX",
+      "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+      "openingLine": 27.5,
       "id": "2026-12-31|401910234|jalenbrunson|pr|over|19.5"
     },
     {
@@ -740,6 +866,9 @@
       "grade": "hit",
       "odds": null,
       "oddsSource": null,
+      "opponent": "PHX",
+      "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+      "openingLine": 24.5,
       "id": "2026-12-31|401910234|jalenbrunson|pts|over|17.5"
     }
   ],
@@ -767,6 +896,9 @@
           "grade": "miss",
           "odds": null,
           "oddsSource": null,
+          "opponent": "ATL",
+          "finalScoreLabel": "MIL 111 · ATL 128 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-31|401910227|tylerherro|fg3m|over|1.5"
         },
         {
@@ -784,6 +916,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "LAC",
+          "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+          "openingLine": 27.5,
           "id": "2026-12-31|401910228|jamesharden|pa|over|19.5"
         }
       ],
@@ -813,6 +948,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "LAC",
+          "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+          "openingLine": 32.5,
           "id": "2026-12-31|401910228|jamesharden|pra|over|23.5"
         },
         {
@@ -830,6 +968,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "NOP",
+          "finalScoreLabel": "LAL 116 · NOP 111 (Final)",
+          "openingLine": 4.5,
           "id": "2026-12-31|401910232|lukadoncic|fg3m|over|3.5"
         }
       ],
@@ -859,6 +1000,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "LAC",
+          "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+          "openingLine": 19.5,
           "id": "2026-12-31|401910228|jamesharden|pts|over|13.5"
         },
         {
@@ -876,6 +1020,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "PHX",
+          "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+          "openingLine": 31.5,
           "id": "2026-12-31|401910234|jalenbrunson|pa|over|24.5"
         }
       ],
@@ -905,6 +1052,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "PHX",
+          "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+          "openingLine": 27.5,
           "id": "2026-12-31|401910234|jalenbrunson|pr|over|19.5"
         },
         {
@@ -922,6 +1072,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "PHX",
+          "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+          "openingLine": 24.5,
           "id": "2026-12-31|401910234|jalenbrunson|pts|over|17.5"
         }
       ],
@@ -951,6 +1104,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "NOP",
+          "finalScoreLabel": "NOP 97 · DET 115 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-30|401910220|duncanrobinson|fg3m|over|1.5"
         },
         {
@@ -968,6 +1124,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "CHI",
+          "finalScoreLabel": "BOS 115 · CHI 100 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-30|401910222|paulgeorge|fg3m|over|1.5"
         }
       ],
@@ -997,6 +1156,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "PHI",
+          "finalScoreLabel": "PHI 117 · PHX 123 (Final)",
+          "openingLine": 34.5,
           "id": "2026-12-30|401910223|devinbooker|pa|over|24.5"
         },
         {
@@ -1014,6 +1176,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "GSW",
+          "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+          "openingLine": 28.5,
           "id": "2026-12-30|401910225|alperensengun|pa|over|19.5"
         }
       ],
@@ -1043,6 +1208,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "PHI",
+          "finalScoreLabel": "PHI 117 · PHX 123 (Final)",
+          "openingLine": 32.5,
           "id": "2026-12-30|401910223|devinbooker|pr|over|24.5"
         },
         {
@@ -1060,6 +1228,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "GSW",
+          "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+          "openingLine": 30.5,
           "id": "2026-12-30|401910225|alperensengun|pr|over|24.5"
         }
       ],
@@ -1089,6 +1260,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "PHI",
+          "finalScoreLabel": "PHI 117 · PHX 123 (Final)",
+          "openingLine": 28.5,
           "id": "2026-12-30|401910223|devinbooker|pts|over|19.5"
         },
         {
@@ -1106,6 +1280,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "GSW",
+          "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+          "openingLine": 40.5,
           "id": "2026-12-30|401910225|alperensengun|pra|over|29.5"
         }
       ],
@@ -1135,6 +1312,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "UTA",
+          "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+          "openingLine": 33.5,
           "id": "2026-12-30|401910224|jalenbrunson|pa|over|24.5"
         },
         {
@@ -1152,6 +1332,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "UTA",
+          "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+          "openingLine": 38.5,
           "id": "2026-12-30|401910224|karlanthonytowns|pra|over|27.5"
         }
       ],
@@ -1181,6 +1364,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "UTA",
+          "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+          "openingLine": 36.5,
           "id": "2026-12-30|401910224|jalenbrunson|pra|over|28.5"
         },
         {
@@ -1198,6 +1384,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "UTA",
+          "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+          "openingLine": 16.5,
           "id": "2026-12-30|401910224|karlanthonytowns|ra|over|11.5"
         }
       ],
@@ -1227,6 +1416,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "UTA",
+          "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+          "openingLine": 26.5,
           "id": "2026-12-30|401910224|jalenbrunson|pts|over|18.5"
         },
         {
@@ -1244,6 +1436,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "UTA",
+          "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+          "openingLine": 12.5,
           "id": "2026-12-30|401910224|karlanthonytowns|reb|over|8.5"
         }
       ],
@@ -1274,6 +1469,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "HOU",
+          "finalScoreLabel": "HOU 113 · LAL 131 (Final)",
+          "openingLine": 44.5,
           "id": "2026-12-29|401910219|lukadoncic|pra|over|33.5"
         },
         {
@@ -1291,6 +1489,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "CLE",
+          "finalScoreLabel": "CLE 120 · BOS 134 (Final)",
+          "openingLine": 26.5,
           "id": "2026-12-28|401910208|jaysontatum|pts|over|18.5"
         }
       ],
@@ -1320,6 +1521,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "ORL",
+          "finalScoreLabel": "ORL 79 · CHA 102 (Final)",
+          "openingLine": 27.5,
           "id": "2026-12-29|401910212|nazreid|pr|over|19.5"
         },
         {
@@ -1337,6 +1541,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "MIA",
+          "finalScoreLabel": "MIA 99 · DAL 115 (Final)",
+          "openingLine": 36.5,
           "id": "2026-12-29|401910214|cooperflagg|pr|over|29.5"
         }
       ],
@@ -1366,6 +1573,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "ORL",
+          "finalScoreLabel": "ORL 79 · CHA 102 (Final)",
+          "openingLine": 30.5,
           "id": "2026-12-29|401910212|nazreid|pra|over|21.5"
         },
         {
@@ -1383,6 +1593,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "MEM",
+          "finalScoreLabel": "SAS 123 · MEM 104 (Final)",
+          "openingLine": 11.5,
           "id": "2026-12-29|401910215|victorwembanyama|reb|over|8.5"
         }
       ],
@@ -1412,6 +1625,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "ORL",
+          "finalScoreLabel": "ORL 79 · CHA 102 (Final)",
+          "openingLine": 7.5,
           "id": "2026-12-29|401910212|nazreid|reb|over|5.5"
         },
         {
@@ -1429,6 +1645,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "HOU",
+          "finalScoreLabel": "HOU 113 · LAL 131 (Final)",
+          "openingLine": 3.5,
           "id": "2026-12-29|401910219|lukadoncic|fg3m|over|2.5"
         }
       ],
@@ -1459,6 +1678,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "DEN",
+          "finalScoreLabel": "IND 102 · DEN 125 (Final)",
+          "openingLine": 7.5,
           "id": "2026-12-27|401910203|andrewnembhard|ast|over|5.5"
         },
         {
@@ -1476,6 +1698,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "LAC",
+          "finalScoreLabel": "MEM 122 · LAC 100 (Final)",
+          "openingLine": 26.5,
           "id": "2026-12-26|401910194|cedriccoward|pr|over|19.5"
         }
       ],
@@ -1505,6 +1730,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "OKC",
+          "finalScoreLabel": "OKC 119 · HOU 102 (Final)",
+          "openingLine": 20.5,
           "id": "2026-12-27|401910195|kevindurant|pts|over|14.5"
         },
         {
@@ -1522,6 +1750,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "WAS",
+          "finalScoreLabel": "WAS 104 · CLE 123 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-27|401910196|jamesharden|fg3m|over|1.5"
         }
       ],
@@ -1551,6 +1782,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "WAS",
+          "finalScoreLabel": "WAS 104 · CLE 123 (Final)",
+          "openingLine": 8.5,
           "id": "2026-12-27|401910196|evanmobley|reb|over|5.5"
         },
         {
@@ -1568,6 +1802,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "WAS",
+          "finalScoreLabel": "WAS 104 · CLE 123 (Final)",
+          "openingLine": 6.5,
           "id": "2026-12-27|401910196|jamesharden|ast|over|4.5"
         }
       ],
@@ -1597,6 +1834,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "MIL",
+          "finalScoreLabel": "MIL 92 · ORL 113 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-27|401910199|tristandasilva|fg3m|over|1.5"
         },
         {
@@ -1614,6 +1854,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "POR",
+          "finalScoreLabel": "POR 97 · DET 104 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-27|401910201|duncanrobinson|fg3m|over|1.5"
         }
       ],
@@ -1642,7 +1885,10 @@
           "finalStat": 2,
           "grade": "hit",
           "odds": 1.22,
-          "oddsSource": "Court Kingz saved pregame scorecard, 26 Dec 2026",
+          "oddsSource": "Playbook saved results",
+          "opponent": "WAS",
+          "finalScoreLabel": "POR 113 · WAS 123 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-26|401910187|toumanicamara|fg3m|over|1.5"
         },
         {
@@ -1660,6 +1906,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "UTA",
+          "finalScoreLabel": "IND 118 · UTA 114 (Final)",
+          "openingLine": 7.5,
           "id": "2026-12-26|401910189|andrewnembhard|ast|over|5.5"
         }
       ],
@@ -1689,6 +1938,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "CHI",
+          "finalScoreLabel": "DET 115 · CHI 106 (Final)",
+          "openingLine": 2.5,
           "id": "2026-12-26|401910192|duncanrobinson|fg3m|over|1.5"
         },
         {
@@ -1706,6 +1958,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "DAL",
+          "finalScoreLabel": "PHX 109 · DAL 117 (Final)",
+          "openingLine": 29.5,
           "id": "2026-12-26|401910193|devinbooker|pts|over|20.5"
         }
       ],
@@ -1738,6 +1993,9 @@
           "grade": "hit",
           "odds": null,
           "oddsSource": null,
+          "opponent": "GSW",
+          "finalScoreLabel": "HOU 105 · GSW 106 (Final)",
+          "openingLine": 23.5,
           "id": "2026-12-30|401910225|alperensengun|pts|over|16.5"
         }
       ],
@@ -1745,6 +2003,703 @@
       "result": "won"
     }
   ],
+  "regular": [
+    {
+      "date": "2026-12-26",
+      "gameId": "401910193",
+      "game": "PHX @ DAL",
+      "player": "Devin Booker",
+      "playerId": "3136193",
+      "team": "PHX",
+      "opponent": "DAL",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 29.5,
+      "finalStat": 31,
+      "finalScoreLabel": "PHX 109 · DAL 117 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-26|401910193|devinbooker|pts|over|29.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910234",
+      "game": "NYK @ PHX",
+      "player": "Jalen Brunson",
+      "playerId": "3934672",
+      "team": "NYK",
+      "opponent": "PHX",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 24.5,
+      "finalStat": 24,
+      "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910234|jalenbrunson|pts|over|24.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910234",
+      "game": "NYK @ PHX",
+      "player": "Jalen Brunson",
+      "playerId": "3934672",
+      "team": "NYK",
+      "opponent": "PHX",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 25.5,
+      "finalStat": 24,
+      "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910234|jalenbrunson|pts|over|25.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910234",
+      "game": "NYK @ PHX",
+      "player": "Jalen Brunson",
+      "playerId": "3934672",
+      "team": "NYK",
+      "opponent": "PHX",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 26.5,
+      "finalStat": 24,
+      "finalScoreLabel": "NYK 102 · PHX 121 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910234|jalenbrunson|pts|over|26.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910227",
+      "game": "MIL @ ATL",
+      "player": "Brayden Burries",
+      "playerId": "5082206",
+      "team": "MIL",
+      "opponent": "ATL",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 17.5,
+      "finalStat": 26,
+      "finalScoreLabel": "MIL 111 · ATL 128 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910227|braydenburries|pts|over|17.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910228",
+      "game": "LAC @ CLE",
+      "player": "James Harden",
+      "playerId": "3992",
+      "team": "CLE",
+      "opponent": "LAC",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 19.5,
+      "finalStat": 19,
+      "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910228|jamesharden|pts|over|19.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910233",
+      "game": "MIA @ OKC",
+      "player": "Shai Gilgeous-Alexander",
+      "playerId": "4278073",
+      "team": "OKC",
+      "opponent": "MIA",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 30.5,
+      "finalStat": 40,
+      "finalScoreLabel": "MIA 109 · OKC 114 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910233|shaigilgeousalexander|pts|over|30.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910228",
+      "game": "LAC @ CLE",
+      "player": "James Harden",
+      "playerId": "3992",
+      "team": "CLE",
+      "opponent": "LAC",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 20.5,
+      "finalStat": 19,
+      "finalScoreLabel": "LAC 123 · CLE 135 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910228|jamesharden|pts|over|20.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910232",
+      "game": "LAL @ NOP",
+      "player": "Luka Doncic",
+      "playerId": "3945274",
+      "team": "LAL",
+      "opponent": "NOP",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 33.5,
+      "finalStat": 36,
+      "finalScoreLabel": "LAL 116 · NOP 111 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910232|lukadoncic|pts|over|33.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910226",
+      "game": "SAS @ CHA",
+      "player": "Stephon Castle",
+      "playerId": "4845367",
+      "team": "SAS",
+      "opponent": "CHA",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 16.5,
+      "finalStat": 28,
+      "finalScoreLabel": "SAS 115 · CHA 93 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910226|stephoncastle|pts|over|16.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-31",
+      "gameId": "401910226",
+      "game": "SAS @ CHA",
+      "player": "Victor Wembanyama",
+      "playerId": "5104157",
+      "team": "SAS",
+      "opponent": "CHA",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 28.5,
+      "finalStat": 31,
+      "finalScoreLabel": "SAS 115 · CHA 93 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-31|401910226|victorwembanyama|pts|over|28.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-30",
+      "gameId": "401910224",
+      "game": "NYK @ UTA",
+      "player": "Jalen Brunson",
+      "playerId": "3934672",
+      "team": "NYK",
+      "opponent": "UTA",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 26.5,
+      "finalStat": 23,
+      "finalScoreLabel": "NYK 115 · UTA 111 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-30|401910224|jalenbrunson|pts|over|26.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-30",
+      "gameId": "401910222",
+      "game": "BOS @ CHI",
+      "player": "Isaac Okoro",
+      "playerId": "4432822",
+      "team": "CHI",
+      "opponent": "BOS",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 6.5,
+      "finalStat": 8,
+      "finalScoreLabel": "BOS 115 · CHI 100 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-30|401910222|isaacokoro|pts|over|6.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-30",
+      "gameId": "401910222",
+      "game": "BOS @ CHI",
+      "player": "Matas Buzelis",
+      "playerId": "4711294",
+      "team": "CHI",
+      "opponent": "BOS",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 13.5,
+      "finalStat": 16,
+      "finalScoreLabel": "BOS 115 · CHI 100 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-30|401910222|matasbuzelis|pts|over|13.5",
+      "grade": "hit",
+      "replay": false
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "401909098",
+      "game": "MIA @ BOS",
+      "player": "Neemias Queta",
+      "playerId": "4397424",
+      "team": "BOS",
+      "opponent": "MIA",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 10.5,
+      "finalStat": 15,
+      "finalScoreLabel": "MIA 85 · BOS 131 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-25|401909098|neemiasqueta|pts|over|10.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "401909097",
+      "game": "SA @ NY",
+      "player": "Victor Wembanyama",
+      "playerId": "5104157",
+      "team": "SAS",
+      "opponent": "NYK",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 29.5,
+      "finalStat": 41,
+      "finalScoreLabel": "SA 93 · NY 91 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-25|401909097|victorwembanyama|pts|over|29.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "401909097",
+      "game": "SA @ NY",
+      "player": "Devin Vassell",
+      "playerId": "4395630",
+      "team": "SAS",
+      "opponent": "NYK",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 10.5,
+      "finalStat": 15,
+      "finalScoreLabel": "SA 93 · NY 91 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-25|401909097|devinvassell|pts|over|10.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "401910172",
+      "game": "DET @ ATL",
+      "player": "Daniss Jenkins",
+      "playerId": "5107199",
+      "team": "DET",
+      "opponent": "ATL",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 15.5,
+      "finalStat": 10,
+      "finalScoreLabel": "DET 102 · ATL 129 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-23|401910172|danissjenkins|pts|over|15.5",
+      "grade": "miss",
+      "replay": true
+    },
+    {
+      "date": "2026-12-22",
+      "gameId": "401910169",
+      "game": "TOR @ WSH",
+      "player": "Anthony Davis",
+      "playerId": "6583",
+      "team": "WAS",
+      "opponent": "TOR",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 23.5,
+      "finalStat": 15,
+      "finalScoreLabel": "TOR 102 · WSH 109 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-22|401910169|anthonydavis|pts|over|23.5",
+      "grade": "miss",
+      "replay": true
+    },
+    {
+      "date": "2026-12-21",
+      "gameId": "401910163",
+      "game": "CHI @ MIA",
+      "player": "Davion Mitchell",
+      "playerId": "4278053",
+      "team": "MIA",
+      "opponent": "CHI",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 13.5,
+      "finalStat": 14,
+      "finalScoreLabel": "CHI 122 · MIA 128 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-21|401910163|davionmitchell|pts|over|13.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-21",
+      "gameId": "401910165",
+      "game": "MEM @ NO",
+      "player": "Jeremiah Fears",
+      "playerId": "5144091",
+      "team": "NOP",
+      "opponent": "MEM",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 13.5,
+      "finalStat": 16,
+      "finalScoreLabel": "MEM 102 · NO 90 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-21|401910165|jeremiahfears|pts|over|13.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-21",
+      "gameId": "401910168",
+      "game": "DEN @ LAC",
+      "player": "Rui Hachimura",
+      "playerId": "4066648",
+      "team": "DEN",
+      "opponent": "LAC",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 13.5,
+      "finalStat": 23,
+      "finalScoreLabel": "DEN 126 · LAC 88 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-21|401910168|ruihachimura|pts|over|13.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-20",
+      "gameId": "401910154",
+      "game": "OKC @ ATL",
+      "player": "Shai Gilgeous-Alexander",
+      "playerId": "4278073",
+      "team": "OKC",
+      "opponent": "ATL",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 30.5,
+      "finalStat": 34,
+      "finalScoreLabel": "OKC 120 · ATL 110 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-20|401910154|shaigilgeousalexander|pts|over|30.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-20",
+      "gameId": "401910154",
+      "game": "OKC @ ATL",
+      "player": "Jared McCain",
+      "playerId": "4683778",
+      "team": "OKC",
+      "opponent": "ATL",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 16.5,
+      "finalStat": 25,
+      "finalScoreLabel": "OKC 120 · ATL 110 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-20|401910154|jaredmccain|pts|over|16.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-20",
+      "gameId": "401910152",
+      "game": "UTAH @ CLE",
+      "player": "Ace Bailey",
+      "playerId": "4873138",
+      "team": "UTA",
+      "opponent": "CLE",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 12.5,
+      "finalStat": 24,
+      "finalScoreLabel": "UTAH 115 · CLE 119 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-20|401910152|acebailey|pts|over|12.5",
+      "grade": "hit",
+      "replay": true
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "401910218",
+      "game": "PHI @ SAC",
+      "player": "Joel Embiid",
+      "playerId": "3059318",
+      "team": "PHI",
+      "opponent": "SAC",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 21.5,
+      "finalStat": 18,
+      "finalScoreLabel": "PHI 128 · SAC 85 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-29|401910218|joelembiid|pts|over|21.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "401910218",
+      "game": "PHI @ SAC",
+      "player": "Joel Embiid",
+      "playerId": "3059318",
+      "team": "PHI",
+      "opponent": "SAC",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 23.5,
+      "finalStat": 18,
+      "finalScoreLabel": "PHI 128 · SAC 85 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-29|401910218|joelembiid|pts|over|23.5",
+      "grade": "miss",
+      "replay": false
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "401910219",
+      "game": "HOU @ LAL",
+      "player": "Amen Thompson",
+      "playerId": "4684740",
+      "team": "HOU",
+      "opponent": "LAL",
+      "market": "pts",
+      "prop": "Points",
+      "side": "over",
+      "line": 16.5,
+      "finalStat": 13,
+      "finalScoreLabel": "HOU 113 · LAL 131 (Final)",
+      "odds": null,
+      "oddsSource": null,
+      "id": "2026-12-29|401910219|amenthompson|pts|over|16.5",
+      "grade": "miss",
+      "replay": false
+    }
+  ],
+  "boxscores": [
+    {
+      "date": "2026-12-21",
+      "gameId": "401910165",
+      "player": "Jeremiah Fears",
+      "playerId": "5144091",
+      "team": "NO",
+      "opponent": "MEM",
+      "game": "MEM @ NO",
+      "finalScoreLabel": "MEM 102 · NO 90 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "16"
+    },
+    {
+      "date": "2026-12-21",
+      "gameId": "401910163",
+      "player": "Davion Mitchell",
+      "playerId": "4278053",
+      "team": "MIA",
+      "opponent": "CHI",
+      "game": "CHI @ MIA",
+      "finalScoreLabel": "CHI 122 · MIA 128 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "14"
+    },
+    {
+      "date": "2026-12-23",
+      "gameId": "401910172",
+      "player": "Daniss Jenkins",
+      "playerId": "5107199",
+      "team": "DET",
+      "opponent": "ATL",
+      "game": "DET @ ATL",
+      "finalScoreLabel": "DET 102 · ATL 129 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "10"
+    },
+    {
+      "date": "2026-12-20",
+      "gameId": "401910154",
+      "player": "Shai Gilgeous-Alexander",
+      "playerId": "4278073",
+      "team": "OKC",
+      "opponent": "ATL",
+      "game": "OKC @ ATL",
+      "finalScoreLabel": "OKC 120 · ATL 110 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "34"
+    },
+    {
+      "date": "2026-12-20",
+      "gameId": "401910154",
+      "player": "Jared McCain",
+      "playerId": "4683778",
+      "team": "OKC",
+      "opponent": "ATL",
+      "game": "OKC @ ATL",
+      "finalScoreLabel": "OKC 120 · ATL 110 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "25"
+    },
+    {
+      "date": "2026-12-21",
+      "gameId": "401910168",
+      "player": "Rui Hachimura",
+      "playerId": "4066648",
+      "team": "DEN",
+      "opponent": "LAC",
+      "game": "DEN @ LAC",
+      "finalScoreLabel": "DEN 126 · LAC 88 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "23"
+    },
+    {
+      "date": "2026-12-22",
+      "gameId": "401910169",
+      "player": "Anthony Davis",
+      "playerId": "6583",
+      "team": "WSH",
+      "opponent": "TOR",
+      "game": "TOR @ WSH",
+      "finalScoreLabel": "TOR 102 · WSH 109 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "15"
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "401909097",
+      "player": "Victor Wembanyama",
+      "playerId": "5104157",
+      "team": "SA",
+      "opponent": "NY",
+      "game": "SA @ NY",
+      "finalScoreLabel": "SA 93 · NY 91 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "41"
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "401909097",
+      "player": "Devin Vassell",
+      "playerId": "4395630",
+      "team": "SA",
+      "opponent": "NY",
+      "game": "SA @ NY",
+      "finalScoreLabel": "SA 93 · NY 91 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "15"
+    },
+    {
+      "date": "2026-12-25",
+      "gameId": "401909098",
+      "player": "Neemias Queta",
+      "playerId": "4397424",
+      "team": "BOS",
+      "opponent": "MIA",
+      "game": "MIA @ BOS",
+      "finalScoreLabel": "MIA 85 · BOS 131 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "15"
+    },
+    {
+      "date": "2026-12-20",
+      "gameId": "401910152",
+      "player": "Ace Bailey",
+      "playerId": "4873138",
+      "team": "UTAH",
+      "opponent": "CLE",
+      "game": "UTAH @ CLE",
+      "finalScoreLabel": "UTAH 115 · CLE 119 (Final)",
+      "source": "ESPN NBA box score",
+      "points": "24"
+    }
+  ],
+  "capturedPrices": [],
   "summary": {
     "legs": 43,
     "multis": 21,
@@ -1768,5 +2723,5 @@
     },
     "missingOdds": 42
   },
-  "generatedAt": "2027-01-01T11:12:58.991Z"
+  "generatedAt": "2027-01-01T11:53:00.742Z"
 }

@@ -1,0 +1,12 @@
+{
+  "regularLine": {
+    "hitRatePct": 89.5,
+    "wins": 17,
+    "losses": 2
+  },
+  "altLine": {
+    "hitRatePct": 97.5,
+    "wins": 39,
+    "losses": 1
+  }
+}

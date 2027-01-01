@@ -1,0 +1,178 @@
+{
+  "timezone": "Australia/Melbourne",
+  "inclusive": true,
+  "updatedAt": "2027-01-01T13:24:55+11:00",
+  "sports": {
+    "mlb": {
+      "name": "MLB",
+      "seasons": [
+        {
+          "season": "2026",
+          "year": 2026,
+          "start": "2026-03-25",
+          "end": "2026-10-28",
+          "source": "https://statsapi.mlb.com/api/v1/seasons/2026?sportId=1",
+          "completed": true,
+          "endedOn": "2026-10-29"
+        },
+        {
+          "season": "2027",
+          "year": 2027,
+          "start": "2027-03-24",
+          "end": "2027-10-31",
+          "source": "https://statsapi.mlb.com/api/v1/seasons/2027?sportId=1"
+        }
+      ],
+      "badge": "year"
+    },
+    "afl": {
+      "name": "AFL",
+      "seasons": [
+        {
+          "season": "2026",
+          "year": 2026,
+          "start": "2026-03-05",
+          "end": "2026-09-26",
+          "source": "https://aflapi.afl.com.au/afl/v2/matches?compSeasonId=85&pageSize=300",
+          "completed": true,
+          "endedOn": "2026-09-27"
+        },
+        {
+          "season": "2027",
+          "year": 2027,
+          "start": "2027-03-17",
+          "end": "2027-10-02",
+          "source": "https://aflapi.afl.com.au/afl/v2/matches?compSeasonId=102&pageSize=300"
+        }
+      ]
+    },
+    "nrl": {
+      "name": "NRL",
+      "seasons": [
+        {
+          "season": "2026",
+          "year": 2026,
+          "start": "2026-03-01",
+          "end": "2026-10-04",
+          "source": "https://www.nrl.com/draw/?competition=111&season=2026&round=1",
+          "completed": true,
+          "endedOn": "2026-10-05"
+        },
+        {
+          "season": "2027",
+          "year": 2027,
+          "start": "2027-02-28",
+          "end": "2027-10-03",
+          "source": "https://www.nrl.com/draw/?competition=111&season=2027&round=1",
+          "notes": "Starts 27 February in Las Vegas = 28 February Melbourne time. Grand Final date was not officially confirmed; 3 October 2027 is provisional and is replaced when NRL.com lists the final."
+        }
+      ]
+    },
+    "nba": {
+      "name": "NBA",
+      "seasons": [
+        {
+          "season": "2025-26",
+          "year": 2026,
+          "start": "2025-10-21",
+          "end": "2026-06-26",
+          "source": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2026",
+          "completed": true
+        },
+        {
+          "season": "2026-27",
+          "year": 2027,
+          "start": "2026-10-20",
+          "end": "2027-06-26",
+          "source": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/seasons/2027/types",
+          "notes": "End date is the outer calendar boundary while the Finals dates are unannounced; switches earlier when the final is completed."
+        }
+      ]
+    },
+    "nhl": {
+      "name": "NHL",
+      "seasons": [
+        {
+          "season": "2026-27",
+          "year": 2027,
+          "start": "2026-09-29",
+          "end": "2027-07-01",
+          "source": "https://sports.core.api.espn.com/v2/sports/hockey/leagues/nhl/seasons/2027/types",
+          "notes": "Regular season starts 29 September 2026 and ends 10 April 2027. End date is a provisional outer boundary; NHL championship completion switches earlier."
+        }
+      ]
+    },
+    "nfl": {
+      "name": "NFL",
+      "seasons": [
+        {
+          "season": "2026",
+          "year": 2026,
+          "start": "2026-09-10",
+          "end": "2027-02-15",
+          "source": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2026/types",
+          "notes": "Opening kickoff 9 September 2026 ET = 10 September Melbourne. Super Bowl 14 February 2027 ET = 15 February Melbourne. Switches earlier if nflverse records the completed Super Bowl."
+        }
+      ]
+    },
+    "epl": {
+      "name": "Premier League",
+      "seasons": [
+        {
+          "season": "2026/27",
+          "year": 2026,
+          "start": "2026-08-22",
+          "end": "2027-05-31",
+          "source": "https://fantasy.premierleague.com/api/fixtures/"
+        }
+      ]
+    },
+    "tennis": {
+      "name": "Tennis",
+      "seasons": [
+        {
+          "season": "2026",
+          "year": 2026,
+          "start": "2026-01-01",
+          "end": "2026-12-13",
+          "source": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard",
+          "completed": true
+        },
+        {
+          "season": "2027",
+          "year": 2027,
+          "start": "2027-01-01",
+          "end": "2027-12-19",
+          "source": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html",
+          "notes": "United Cup starts 1 January 2027; last listed event is Next Gen ATP Finals in the week of 13 December 2027. End of that week is provisional."
+        }
+      ]
+    },
+    "ufc": {
+      "name": "UFC",
+      "seasons": [
+        {
+          "season": "2027",
+          "year": 2027,
+          "start": "2027-01-01",
+          "end": "2027-12-31",
+          "source": "https://www.ufc.com/events"
+        }
+      ],
+      "yearRound": true
+    },
+    "boxing": {
+      "name": "Boxing",
+      "seasons": [
+        {
+          "season": "2027",
+          "year": 2027,
+          "start": "2027-01-01",
+          "end": "2027-12-31",
+          "source": "https://www.espn.com/boxing/schedule"
+        }
+      ],
+      "yearRound": true
+    }
+  }
+}

@@ -540,6 +540,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Arthur Fils",
+              "decimal": 1.062
+            },
+            {
+              "side": "Arthur Fery",
+              "decimal": 2.25
+            }
+          ]
         }
       ],
       "sources": [
@@ -1077,6 +1092,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Flavio Cobolli",
+              "decimal": 1.44
+            },
+            {
+              "side": "Holger Rune",
+              "decimal": 1.22
+            }
+          ]
         }
       ],
       "sources": [
@@ -1597,6 +1627,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Jiří Lehečka",
+              "decimal": 1.22
+            },
+            {
+              "side": "Stefanos Tsitsipas",
+              "decimal": 1.5
+            }
+          ]
         }
       ],
       "sources": [
@@ -2118,6 +2163,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Ben Shelton",
+              "decimal": 1.04
+            },
+            {
+              "side": "Alexander Shevchenko",
+              "decimal": 2.5
+            }
+          ]
         }
       ],
       "sources": [
@@ -2387,6 +2447,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Alexander Blockx",
+              "decimal": 1.2
+            },
+            {
+              "side": "Tomás Martín Etcheverry",
+              "decimal": 1.5
+            }
+          ]
         }
       ],
       "sources": [
@@ -5245,7 +5320,23 @@
         }
       ],
       "odds": null,
-      "props": null,
+      "props": [
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Yannick Hanfmann",
+              "decimal": 1.4
+            },
+            {
+              "side": "Jérôme Kym",
+              "decimal": 1.22
+            }
+          ]
+        }
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/2027_United_Cup",
         "https://tennisconnected.com/atp-and-wta-2027-daily-schedule-friday-january-1-for-the-united-cup/",
@@ -6189,6 +6280,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Jasmine Paolini",
+              "decimal": 1.18
+            },
+            {
+              "side": "Anhelina Kalinina",
+              "decimal": 1.72
+            }
+          ]
         }
       ],
       "sources": [
@@ -6666,7 +6772,23 @@
         }
       ],
       "odds": null,
-      "props": null,
+      "props": [
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Alexander Zverev",
+              "decimal": 1.02
+            },
+            {
+              "side": "Adolfo Daniel Vallejo",
+              "decimal": 3.5
+            }
+          ]
+        }
+      ],
       "sources": [
         "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20270101",
         "https://sports.core.api.espn.com/v2/sports/tennis/leagues/atp/seasons/2026/types/2/weeks/52/rankings/1",
@@ -7139,7 +7261,23 @@
         }
       ],
       "odds": null,
-      "props": null,
+      "props": [
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Taylor Fritz",
+              "decimal": 1.05
+            },
+            {
+              "side": "Alexei Popyrin",
+              "decimal": 2.5
+            }
+          ]
+        }
+      ],
       "sources": [
         "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20270101",
         "https://sports.core.api.espn.com/v2/sports/tennis/leagues/atp/seasons/2026/types/2/weeks/52/rankings/1",
@@ -7938,6 +8076,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Quentin Halys",
+              "decimal": 1.28
+            },
+            {
+              "side": "Arthur Rinderknech",
+              "decimal": 1.4
+            }
+          ]
         }
       ],
       "sources": [
@@ -9193,6 +9346,21 @@
           "bookmaker": "Bovada",
           "capturedAt": "2027-01-01T11:33:07+00:00",
           "source": "https://www.bovada.lv/services/sports/event/coupon/events/A/description/tennis?marketFilterId=def&preMatchOnly=true&lang=en"
+        },
+        {
+          "market": "To Win a Set",
+          "line": null,
+          "bookmaker": "bet365",
+          "outcomes": [
+            {
+              "side": "Thiago Agustin Tirante",
+              "decimal": 2.1
+            },
+            {
+              "side": "Alex de Minaur",
+              "decimal": 1.071
+            }
+          ]
         }
       ],
       "sources": [

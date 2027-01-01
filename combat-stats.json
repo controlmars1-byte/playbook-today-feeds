@@ -1,0 +1,2711 @@
+{
+ "generated_at": "2027-01-01T18:36:23+11:00",
+ "source": "Lines Agent public research (UFCStats, BoxRec, ESPN, Tapology, official promotion sources)",
+ "note": "null = not found; never fabricated",
+ "events": [
+  {
+   "event": "Yair Rodriguez v Steve Garcia",
+   "sport": "MMA",
+   "start_aedt": "2027-01-17T12:00:00+11:00",
+   "fighters": {
+    "Yair Rodriguez": {
+     "record": {
+      "value": "21-5-0",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "note": "UFC official record as displayed, NC not included; record from ?page=1 listing",
+      "url_variant": "https://www.ufc.com/athlete/yair-rodriguez?page=1"
+     },
+     "last5": {
+      "value": [
+       {
+        "date": "2025-04-12",
+        "opponent": "Patricio Freire",
+        "result": "W",
+        "method": "unanimous decision",
+        "round": 3,
+        "time": "5:00",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/yair-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2024-02-24",
+        "opponent": "Brian Ortega",
+        "result": "L",
+        "method": "submission",
+        "round": 3,
+        "time": "0:58",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/yair-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2023-07-08",
+        "opponent": "Alexander Volkanovski",
+        "result": "L",
+        "method": "KO/TKO",
+        "round": 3,
+        "time": "4:19",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/yair-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2023-02-11",
+        "opponent": "Josh Emmett",
+        "result": "W",
+        "method": "submission",
+        "round": 2,
+        "time": "4:29",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/yair-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2022-07-16",
+        "opponent": "Brian Ortega",
+        "result": "W",
+        "method": "TKO (injury)",
+        "round": 1,
+        "time": "4:11",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/yair-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "Latest completed MMA fights verified in authorized source; null slots not verified, not invented."
+     },
+     "avg_fight_time": {
+      "value": "13:14",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed fight statistics; not whole-career non-UFC matches"
+     },
+     "finish_ko_tko_pct": {
+      "value": 38.1,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "8 KO/TKO wins / 21 professional wins; not all fights"
+     },
+     "finish_submission_pct": {
+      "value": 23.81,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "5 submission wins / 21 professional wins; not all fights"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 4.65,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed statistics"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 0.71,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "takedown_accuracy_pct": {
+      "value": 23.53,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "8 landed / 34 attempted"
+     },
+     "reach_inches": {
+      "value": 71,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "age_years": {
+      "value": 34,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "weight_class": {
+      "value": "Featherweight",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/yair-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "opponent": {
+      "value": "Steve Garcia",
+      "source": "UFC.com official event schedule (indexed public capture)",
+      "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     }
+    },
+    "Steve Garcia": {
+     "record": {
+      "value": "19-6-0",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "date": "2026-06-14",
+        "opponent": "Diego Lopes",
+        "result": "L",
+        "method": "KO/TKO",
+        "round": 2,
+        "time": "2:42",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/steve-garcia",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2025-11-01",
+        "opponent": "David Onama",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "time": "3:34",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/steve-garcia",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2025-07-12",
+        "opponent": "Calvin Kattar",
+        "result": "W",
+        "method": "unanimous decision",
+        "round": 3,
+        "time": "5:00",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/steve-garcia",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2024-09-07",
+        "opponent": "Kyle Nelson",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "time": "3:59",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/steve-garcia",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2024-07-20",
+        "opponent": "Seung Woo Choi",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "time": "1:36",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/steve-garcia",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "Latest completed MMA fights verified in authorized source; null slots not verified, not invented."
+     },
+     "avg_fight_time": {
+      "value": "05:58",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed fight statistics; not whole-career non-UFC matches"
+     },
+     "finish_ko_tko_pct": {
+      "value": 78.95,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "15 KO/TKO wins / 19 professional wins; not all fights"
+     },
+     "finish_submission_pct": {
+      "value": 0,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "0 submission wins / 19 professional wins; not all fights"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 5.46,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed statistics"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 0.77,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "takedown_accuracy_pct": {
+      "value": 40,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "4 landed / 10 attempted"
+     },
+     "reach_inches": {
+      "value": 75,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "age_years": {
+      "value": 34,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "weight_class": {
+      "value": "Featherweight",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/steve-garcia",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "opponent": {
+      "value": "Yair Rodriguez",
+      "source": "UFC.com official event schedule (indexed public capture)",
+      "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     }
+    }
+   }
+  },
+  {
+   "event": "Daniel Rodriguez v Roberto Soldic",
+   "sport": "MMA",
+   "start_aedt": "2027-01-17T12:00:00+11:00",
+   "fighters": {
+    "Daniel Rodriguez": {
+     "record": {
+      "value": "20-6-0",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "date": "2026-08-01",
+        "opponent": "Uroš Medić",
+        "result": "L",
+        "method": "KO/TKO",
+        "round": 1,
+        "time": "0:30",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2025-07-19",
+        "opponent": "Kevin Holland",
+        "result": "W",
+        "method": "unanimous decision",
+        "round": 3,
+        "time": "5:00",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2025-05-03",
+        "opponent": "Santiago Ponzinibbio",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 3,
+        "time": "1:12",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2024-10-12",
+        "opponent": "Alex Morono",
+        "result": "W",
+        "method": "split decision",
+        "round": 3,
+        "time": "5:00",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2024-06-22",
+        "opponent": "Kelvin Gastelum",
+        "result": "L",
+        "method": "unanimous decision",
+        "round": 3,
+        "time": "5:00",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "Latest completed MMA fights verified in authorized source; null slots not verified, not invented."
+     },
+     "avg_fight_time": {
+      "value": "11:08",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed fight statistics; not whole-career non-UFC matches"
+     },
+     "finish_ko_tko_pct": {
+      "value": 45,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "9 KO/TKO wins / 20 professional wins; not all fights"
+     },
+     "finish_submission_pct": {
+      "value": 20,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "4 submission wins / 20 professional wins; not all fights"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 7.19,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed statistics"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 0.51,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "takedown_accuracy_pct": {
+      "value": 50,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "Derived: rounded 1279/7.19 minutes ×0.51/15 implies 6 landed (unique integer under rounding); 6/12 attempted =50%. Direct landed field missing.",
+      "calculation_status": "derived estimate from published rounded rates and attempt totals; not directly reported"
+     },
+     "reach_inches": {
+      "value": 74,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "age_years": {
+      "value": 40,
+      "source": "ESPN profile DOB 1986-12-31, age calculated at AEDT capture",
+      "url": "https://www.espn.com.ec/mma/peleador/_/id/4426312/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/daniel-rodriguez",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "opponent": {
+      "value": "Roberto Soldić",
+      "source": "UFC.com official event schedule (indexed public capture)",
+      "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     }
+    },
+    "Roberto Soldic": {
+     "record": {
+      "value": "22-4-0",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "date": "2026-10-03",
+        "opponent": "Khaos Williams",
+        "result": "W",
+        "method": "unanimous decision",
+        "round": 3,
+        "time": "5:00",
+        "source": "UFC.com profile narrative (win/loss direction; generic Win badges inconsistent)",
+        "url": "https://www.ufc.com/athlete/roberto-soldic",
+        "captured_at": "2027-01-01T18:31:28+11:00"
+       },
+       {
+        "date": "2025-02-20",
+        "opponent": "Dagi Arslanaliev",
+        "result": "W",
+        "method": "KO",
+        "round": 1,
+        "time": "1:55",
+        "source": "ONE Championship official",
+        "url": "https://www.onefc.com/videos/roberto-soldic-flattened-dagi-arslanaliev-in-style/",
+        "captured_at": "2027-01-01T18:33:14+11:00"
+       },
+       {
+        "date": "2023-05-05",
+        "opponent": "Zebaztian Kadestam",
+        "result": "L",
+        "method": "KO/TKO",
+        "round": 2,
+        "time": "0:45",
+        "source": "ONE Championship official",
+        "url": "https://www.onefc.com/features/zebaztian-kadestam-breaks-down-shocking-knockout-of-roberto-soldic-at-one-fight-night-10/",
+        "captured_at": "2027-01-01T18:33:14+11:00"
+       },
+       {
+        "date": "2022-12-03",
+        "opponent": "Murad Ramazanov",
+        "result": "NC",
+        "method": "No contest",
+        "round": 1,
+        "time": "2:06",
+        "source": "ONE Championship official (Philippines local date; Dec 2 US broadcast)",
+        "url": "https://www.onefc.com/news/soldic-vs-ramazanov-ends-in-no-contest-more-action-from-one-on-prime-video-5-main-card/",
+        "captured_at": "2027-01-01T18:33:14+11:00"
+       },
+       {
+        "date": "2021-12-18",
+        "opponent": "Mamed Khalidov",
+        "result": "W",
+        "method": "KO",
+        "round": 2,
+        "time": "3:40",
+        "source": "KSW official fight history",
+        "url": "https://www.kswmma.com/en/fighter/mamed-chalidow",
+        "captured_at": "2027-01-01T18:33:14+11:00"
+       }
+      ],
+      "source": "UFC.com, ONE Championship, KSW official event sources",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:33:14+11:00",
+      "scope": "Last five professional MMA bouts; includes a no contest, excludes boxing. Sources per bout."
+     },
+     "avg_fight_time": {
+      "value": "15:00",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed fight statistics; not whole-career non-UFC matches"
+     },
+     "finish_ko_tko_pct": {
+      "value": 81.82,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "18 KO/TKO wins / 22 professional wins; not all fights"
+     },
+     "finish_submission_pct": {
+      "value": 4.55,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "1 submission wins / 22 professional wins; not all fights"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 6.27,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "UFC-listed statistics"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 3,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "takedown_accuracy_pct": {
+      "value": 100,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00",
+      "scope": "Derived: the only UFC fight took 15:00, 3.00 takedowns/15 min and 3 attempts implies 3/3 =100%; direct landed field missing.",
+      "calculation_status": "derived estimate from published rounded rates and attempt totals; not directly reported"
+     },
+     "reach_inches": {
+      "value": 73,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "age_years": {
+      "value": 31,
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight",
+      "source": "UFC.com official athlete profile (indexed public capture)",
+      "url": "https://www.ufc.com/athlete/roberto-soldic",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     },
+     "opponent": {
+      "value": "Daniel Rodriguez",
+      "source": "UFC.com official event schedule (indexed public capture)",
+      "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
+      "captured_at": "2027-01-01T18:31:28+11:00"
+     }
+    }
+   }
+  },
+  {
+   "event": "Gabriel Bonfim v Sean Brady",
+   "sport": "MMA",
+   "start_aedt": "2027-01-24T12:00:00+11:00",
+   "fighters": {
+    "Gabriel Bonfim": {
+     "record": {
+      "value": "20-1-0",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": "Belal Muhammad",
+        "result": "W",
+        "method": "UD",
+        "round": 5,
+        "date": "2026-06-06",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Randy Brown",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 2,
+        "date": "2025-11-08",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Stephen Thompson",
+        "result": "W",
+        "method": "SD",
+        "round": 3,
+        "date": "2025-07-12",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Khaos Williams",
+        "result": "W",
+        "method": "Submission",
+        "round": 2,
+        "date": "2025-02-15",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/gabriel-bonfim?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Ange Loosa",
+        "result": "W",
+        "method": "UD",
+        "round": 3,
+        "date": "2024-07-13",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/gabriel-bonfim?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "completed fights; individual sources in each row"
+     },
+     "avg_fight_time": {
+      "value": "09:43",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "UFC published tracked career averages; mm:ss"
+     },
+     "finish_ko_tko_pct": {
+      "value": 20,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 4,
+      "denominator": 20,
+      "denominator_type": "professional wins"
+     },
+     "finish_submission_pct": {
+      "value": 65,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 13,
+      "denominator": 20,
+      "denominator_type": "professional wins"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 4.76,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 2.57,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 72.5,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "age_years": {
+      "value": 29,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "opponent": {
+      "value": "Sean Brady",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/gabriel-bonfim",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     }
+    },
+    "Sean Brady": {
+     "record": {
+      "value": "19-2-0",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": "Joaquin Buckley",
+        "result": "W",
+        "method": "UD",
+        "round": 3,
+        "date": "2026-05-09",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/sean-brady",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Michael Morales",
+        "result": "L",
+        "method": "KO/TKO",
+        "round": 1,
+        "date": "2025-11-15",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/sean-brady",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Leon Edwards",
+        "result": "W",
+        "method": "Submission",
+        "round": 4,
+        "date": "2025-03-22",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/sean-brady?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Gilbert Burns",
+        "result": "W",
+        "method": "UD",
+        "round": 5,
+        "date": "2024-09-07",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/sean-brady?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Kelvin Gastelum",
+        "result": "W",
+        "method": "Submission",
+        "round": 3,
+        "date": "2023-12-02",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/sean-brady?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "completed fights; individual sources in each row"
+     },
+     "avg_fight_time": {
+      "value": "13:21",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "UFC published tracked career averages; mm:ss"
+     },
+     "finish_ko_tko_pct": {
+      "value": 15.79,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 3,
+      "denominator": 19,
+      "denominator_type": "professional wins"
+     },
+     "finish_submission_pct": {
+      "value": 31.58,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 6,
+      "denominator": 19,
+      "denominator_type": "professional wins"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 4.08,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 3.58,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 72,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "age_years": {
+      "value": 34,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "opponent": {
+      "value": "Gabriel Bonfim",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/sean-brady",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     }
+    }
+   }
+  },
+  {
+   "event": "Joshua Van v Manel Kape",
+   "sport": "MMA",
+   "start_aedt": "2027-01-31T15:30:00+11:00",
+   "fighters": {
+    "Joshua Van": {
+     "record": {
+      "value": "18-2-0",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": "Alexandre Pantoja",
+        "result": "W",
+        "method": "UD",
+        "round": 5,
+        "date": "2026-09-19",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/joshua-van",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Tatsuro Taira",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 5,
+        "date": "2026-05-09",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/joshua-van",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Alexandre Pantoja",
+        "result": "W",
+        "method": "TKO (injury)",
+        "round": 1,
+        "date": "2025-12-06",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/joshua-van",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Brandon Royval",
+        "result": "W",
+        "method": "UD",
+        "round": 3,
+        "date": "2025-06-28",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/joshua-van",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Bruno Silva",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 3,
+        "date": "2025-06-07",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/joshua-van",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "completed fights; individual sources in each row"
+     },
+     "avg_fight_time": {
+      "value": "14:14",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "UFC published tracked career averages; mm:ss"
+     },
+     "finish_ko_tko_pct": {
+      "value": 50,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 9,
+      "denominator": 18,
+      "denominator_type": "professional wins"
+     },
+     "finish_submission_pct": {
+      "value": 11.11,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 2,
+      "denominator": 18,
+      "denominator_type": "professional wins"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 8.26,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 0.7,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 65,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "age_years": {
+      "value": 25,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "weight_class": {
+      "value": "Flyweight",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "opponent": {
+      "value": "Manel Kape",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/joshua-van",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     }
+    },
+    "Manel Kape": {
+     "record": {
+      "value": "23-7-0",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": "Kyoji Horiguchi",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 3,
+        "date": "2026-06-20",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/manel-kape",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Brandon Royval",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "date": "2025-12-13",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/manel-kape",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Asu Almabayev",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 3,
+        "date": "2025-03-01",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/manel-kape?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Bruno Silva",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 3,
+        "date": "2024-12-14",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/manel-kape?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Muhammad Mokaev",
+        "result": "L",
+        "method": "UD",
+        "round": 3,
+        "date": "2024-07-27",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/manel-kape?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "completed fights; individual sources in each row"
+     },
+     "avg_fight_time": {
+      "value": "11:16",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "UFC published tracked career averages; mm:ss"
+     },
+     "finish_ko_tko_pct": {
+      "value": 65.22,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 15,
+      "denominator": 23,
+      "denominator_type": "professional wins"
+     },
+     "finish_submission_pct": {
+      "value": 21.74,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 5,
+      "denominator": 23,
+      "denominator_type": "professional wins"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 4.68,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 0.36,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 68,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "age_years": {
+      "value": 33,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "weight_class": {
+      "value": "Flyweight",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "opponent": {
+      "value": "Joshua Van",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/manel-kape",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     }
+    }
+   }
+  },
+  {
+   "event": "Carlos Prates v Michael Morales",
+   "sport": "MMA",
+   "start_aedt": "2027-01-31T15:00:00+11:00",
+   "fighters": {
+    "Carlos Prates": {
+     "record": {
+      "value": "24-7-0",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": "Jack Della Maddalena",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 3,
+        "date": "2026-05-02",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/carlos-prates",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Leon Edwards",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 2,
+        "date": "2025-11-15",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/carlos-prates",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Geoff Neal",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "date": "2025-08-16",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/carlos-prates",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Ian Machado Garry",
+        "result": "L",
+        "method": "UD",
+        "round": 5,
+        "date": "2025-04-26",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/carlos-prates?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Neil Magny",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "date": "2024-11-09",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/carlos-prates?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "completed fights; individual sources in each row"
+     },
+     "avg_fight_time": {
+      "value": "09:18",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "UFC published tracked career averages; mm:ss"
+     },
+     "finish_ko_tko_pct": {
+      "value": 79.17,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 19,
+      "denominator": 24,
+      "denominator_type": "professional wins"
+     },
+     "finish_submission_pct": {
+      "value": 12.5,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 3,
+      "denominator": 24,
+      "denominator_type": "professional wins"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 4.41,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 0.18,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 78,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "age_years": {
+      "value": 33,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "opponent": {
+      "value": "Michael Morales",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/carlos-prates",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     }
+    },
+    "Michael Morales": {
+     "record": {
+      "value": "19-0-0",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": "Sean Brady",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "date": "2025-11-15",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/michael-morales",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Gilbert Burns",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "date": "2025-05-17",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/michael-morales?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Neil Magny",
+        "result": "W",
+        "method": "KO/TKO",
+        "round": 1,
+        "date": "2024-08-24",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/michael-morales?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Jake Matthews",
+        "result": "W",
+        "method": "UD",
+        "round": 3,
+        "date": "2023-11-18",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/michael-morales?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       },
+       {
+        "opponent": "Max Griffin",
+        "result": "W",
+        "method": "UD",
+        "round": 3,
+        "date": "2023-07-01",
+        "source": "UFC.com official athlete profile",
+        "url": "https://www.ufc.com/athlete/michael-morales?page=1",
+        "captured_at": "2027-01-01T18:31:16+11:00"
+       }
+      ],
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "completed fights; individual sources in each row"
+     },
+     "avg_fight_time": {
+      "value": "09:00",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "scope": "UFC published tracked career averages; mm:ss"
+     },
+     "finish_ko_tko_pct": {
+      "value": 73.68,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 14,
+      "denominator": 19,
+      "denominator_type": "professional wins"
+     },
+     "finish_submission_pct": {
+      "value": 5.26,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00",
+      "numerator": 1,
+      "denominator": 19,
+      "denominator_type": "professional wins"
+     },
+     "significant_strikes_landed_per_min": {
+      "value": 5.68,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "ko_ratio_pct": null,
+     "takedowns_per_15_min": {
+      "value": 1.04,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 79,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "age_years": {
+      "value": 27,
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     },
+     "opponent": {
+      "value": "Carlos Prates",
+      "source": "UFC.com official athlete profile",
+      "url": "https://www.ufc.com/athlete/michael-morales",
+      "captured_at": "2027-01-01T18:31:16+11:00"
+     }
+    }
+   }
+  },
+  {
+   "event": "Amanda Serrano v Skye Falzon",
+   "sport": "Boxing",
+   "start_aedt": "2027-01-10T15:00:00+11:00",
+   "fighters": {
+    "Amanda Serrano": {
+     "record": {
+      "value": "50-4-1",
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/488530",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "note": "W-L-D; no contests excluded. NC count not independently confirmed."
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": {
+         "value": "Lucrecia Anabella Manzur",
+         "source": "ESPN (result, date approximate in ESPN reporting) + BoxRec order",
+         "url": "https://www.espn.com.ec/boxeo/nota/_/id/17149420/amanda-serrano-vs-lucrecia-manzur-resultado-peso-pluma-amb-omb",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "MVP result",
+         "url": "https://www.mostvaluablepromotions.com/mvp-x-tiktok-serrano-vs-manzur-results/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "MD",
+         "source": "MVP result",
+         "url": "https://www.mostvaluablepromotions.com/mvp-x-tiktok-serrano-vs-manzur-results/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "MVP result",
+         "url": "https://www.mostvaluablepromotions.com/mvp-x-tiktok-serrano-vs-manzur-results/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2026-08-21",
+         "source": "ESPN (result, date approximate in ESPN reporting) + BoxRec order",
+         "url": "https://www.espn.com.ec/boxeo/nota/_/id/17149420/amanda-serrano-vs-lucrecia-manzur-resultado-peso-pluma-amb-omb",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "notes": "Calendar date corroborated by event reporting; WBA profile has shifted dates."
+       },
+       {
+        "opponent": {
+         "value": "Cheyenne Hanson",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "TKO",
+         "source": "MVP result",
+         "url": "https://www.mostvaluablepromotions.com/mvpw-03-results-han-vs-holm-2-serrano-vs-hanson-live-round-by-round-updates/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 2,
+         "source": "MVP result",
+         "url": "https://www.mostvaluablepromotions.com/mvpw-03-results-han-vs-holm-2-serrano-vs-hanson-live-round-by-round-updates/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2026-05-30",
+         "source": "MVP result",
+         "url": "https://www.mostvaluablepromotions.com/mvpw-03-results-han-vs-holm-2-serrano-vs-hanson-live-round-by-round-updates/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "stoppage_time": {
+         "value": "2:25",
+         "source": "MVP result",
+         "url": "https://www.mostvaluablepromotions.com/mvpw-03-results-han-vs-holm-2-serrano-vs-hanson-live-round-by-round-updates/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Reina Tellez",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "MVP official event",
+         "url": "https://www.mostvaluablepromotions.com/event/serrano-vs-tellez/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": null,
+        "date": {
+         "value": "2026-01-03",
+         "source": "MVP official event",
+         "url": "https://www.mostvaluablepromotions.com/event/serrano-vs-tellez/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Katie Taylor",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "L",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "MD",
+         "source": "MVP official event",
+         "url": "https://www.mostvaluablepromotions.com/event/taylor-vs-serrano/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": null,
+        "date": {
+         "value": "2025-07-11",
+         "source": "MVP official event",
+         "url": "https://www.mostvaluablepromotions.com/event/taylor-vs-serrano/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Katie Taylor",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "L",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/488530",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "MVP official event",
+         "url": "https://www.mostvaluablepromotions.com/event/paul-vs-tyson/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": null,
+        "date": {
+         "value": "2024-11-15",
+         "source": "MVP official event",
+         "url": "https://www.mostvaluablepromotions.com/event/paul-vs-tyson/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       }
+      ],
+      "source": "BoxRec, ESPN and official promoter/governing body sources; field-level citations",
+      "url": "https://www.espn.com.ec/boxeo/nota/_/id/17149420/amanda-serrano-vs-lucrecia-manzur-resultado-peso-pluma-amb-omb",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Five most recent identified professional boxing appearances; unknown individual subfields null."
+     },
+     "avg_fight_time": null,
+     "finish_ko_tko_pct": {
+      "value": 64,
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/488530",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Official KO wins / professional wins (includes TKO where included in source KO total)",
+      "numerator": 32,
+      "denominator": 50
+     },
+     "finish_submission_pct": null,
+     "significant_strikes_landed_per_min": null,
+     "ko_ratio_pct": {
+      "value": 58.18,
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/488530",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "KO wins / W+L+D; excludes NC",
+      "numerator": 32,
+      "denominator": 55
+     },
+     "takedowns_per_15_min": null,
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 65.35,
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/488530",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Converted source reach 166 cm to inches"
+     },
+     "age_years": {
+      "value": 38,
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/488530",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "weight_class": {
+      "value": "Featherweight (126 lb)",
+      "source": "MVP promoter",
+      "url": "https://www.mostvaluablepromotions.com/amanda-serrano-vs-skye-falzon-the-last-walk-january-9/",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "opponent": {
+      "value": "Skye Falzon",
+      "source": "MVP promoter",
+      "url": "https://www.mostvaluablepromotions.com/amanda-serrano-vs-skye-falzon-the-last-walk-january-9/",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     }
+    },
+    "Skye Falzon": {
+     "record": {
+      "value": "12-2-0",
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/925239",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "note": "W-L-D; no contests excluded. NC count not independently confirmed."
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": {
+         "value": "Monika Singh",
+         "source": "BoxRec + WBA match report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-dominates-monika-singh-to-capture-wba-oceania-and-wba-asia-featherweight-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec + WBA match report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-dominates-monika-singh-to-capture-wba-oceania-and-wba-asia-featherweight-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "BoxRec + WBA match report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-dominates-monika-singh-to-capture-wba-oceania-and-wba-asia-featherweight-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "round": {
+         "value": 10,
+         "source": "BoxRec + WBA match report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-dominates-monika-singh-to-capture-wba-oceania-and-wba-asia-featherweight-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "date": {
+         "value": "2026-09-11",
+         "source": "BoxRec + WBA match report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-dominates-monika-singh-to-capture-wba-oceania-and-wba-asia-featherweight-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "notes": "WBA report confirms decision and 99-91 scorecards, date Sept 11 corroborated by BoxingScene/local reporting."
+       },
+       {
+        "opponent": {
+         "value": "Usanakorn Thawilsuhannawang",
+         "source": "WBA result report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-scores-knockout-to-claim-wba-oceania-and-wba-asia-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "WBA result report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-scores-knockout-to-claim-wba-oceania-and-wba-asia-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "TKO",
+         "source": "WBA Asia title results",
+         "url": "https://wbaasiaboxing.com/results/index.html?gEn=&mCd=&nMt=2&oRg=WBA_ASIA_FEMALE&pgn=1&psver=10&sCo=&sCt=1&sRt=&sTc=result&tLv=",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 5,
+         "source": "WBA Asia title results",
+         "url": "https://wbaasiaboxing.com/results/index.html?gEn=&mCd=&nMt=2&oRg=WBA_ASIA_FEMALE&pgn=1&psver=10&sCo=&sCt=1&sRt=&sTc=result&tLv=",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2025-08-23",
+         "source": "WBA result report",
+         "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-scores-knockout-to-claim-wba-oceania-and-wba-asia-titles",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "notes": "KO class from official WBA, exact stoppage time unavailable on BoxRec.",
+        "stoppage_time": {
+         "value": "1:23",
+         "source": "WBA Asia title results",
+         "url": "https://wbaasiaboxing.com/results/index.html?gEn=&mCd=&nMt=2&oRg=WBA_ASIA_FEMALE&pgn=1&psver=10&sCo=&sCt=1&sRt=&sTc=result&tLv=",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Jittamat Phomta",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/925239",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/925239",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": null,
+        "round": null,
+        "date": null
+       },
+       {
+        "opponent": {
+         "value": "Nattarat Prempida",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/925239",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/925239",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": null,
+        "round": null,
+        "date": null
+       },
+       {
+        "opponent": {
+         "value": "Wanasanan Onuch",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/925239",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/en/box-pro/925239",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": null,
+        "round": null,
+        "date": null
+       }
+      ],
+      "source": "BoxRec, ESPN and official promoter/governing body sources; field-level citations",
+      "url": "https://www.wbaboxing.com/boxing-news/skye-falzon-dominates-monika-singh-to-capture-wba-oceania-and-wba-asia-featherweight-titles",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Five most recent identified professional boxing appearances; unknown individual subfields null."
+     },
+     "avg_fight_time": null,
+     "finish_ko_tko_pct": {
+      "value": 58.33,
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/925239",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Official KO wins / professional wins (includes TKO where included in source KO total)",
+      "numerator": 7,
+      "denominator": 12
+     },
+     "finish_submission_pct": null,
+     "significant_strikes_landed_per_min": null,
+     "ko_ratio_pct": {
+      "value": 50,
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/925239",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "KO wins / W+L+D; excludes NC",
+      "numerator": 7,
+      "denominator": 14
+     },
+     "takedowns_per_15_min": null,
+     "takedown_accuracy_pct": null,
+     "reach_inches": null,
+     "age_years": {
+      "value": 38,
+      "source": "BoxRec",
+      "url": "https://boxrec.com/en/box-pro/925239",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "weight_class": {
+      "value": "Featherweight (126 lb)",
+      "source": "MVP promoter",
+      "url": "https://www.mostvaluablepromotions.com/amanda-serrano-vs-skye-falzon-the-last-walk-january-9/",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "opponent": {
+      "value": "Amanda Serrano",
+      "source": "MVP promoter",
+      "url": "https://www.mostvaluablepromotions.com/amanda-serrano-vs-skye-falzon-the-last-walk-january-9/",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     }
+    }
+   }
+  },
+  {
+   "event": "Daniel Dubois v Joseph Parker",
+   "sport": "Boxing",
+   "start_aedt": "2027-01-31T09:30:00+11:00",
+   "fighters": {
+    "Daniel Dubois": {
+     "record": {
+      "value": "24-3-0",
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "note": "W-L-D; no contests excluded. NC count not independently confirmed."
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": {
+         "value": "Fabio Wardley",
+         "source": "Queensberry event press release",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Queensberry event press release",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "KO/TKO (promoter lists KO)",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 2,
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2026-10-17",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date_month": {
+         "value": "2026-10",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Fabio Wardley",
+         "source": "Queensberry event press release",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Queensberry event press release",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "TKO",
+         "source": "WBO official champions page",
+         "url": "https://wboboxing.com/male-champions/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 11,
+         "source": "WBO official champions page",
+         "url": "https://wboboxing.com/male-champions/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2026-05-09",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date_month": {
+         "value": "2026-05",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Oleksandr Usyk",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "L",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "KO",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 5,
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2025-07-19",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date_month": {
+         "value": "2025-07",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Anthony Joshua",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "KO",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 5,
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2024-09-21",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date_month": {
+         "value": "2024-09",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Filip Hrgovic",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "TKO",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 8,
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2024-06-01",
+         "source": "Queensberry official fighter history",
+         "url": "https://queensberry.co.uk/pages/daniel-dubois",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date_month": {
+         "value": "2024-06",
+         "source": "BoxRec",
+         "url": "https://boxrec.com/fr/box-pro/787430",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       }
+      ],
+      "source": "BoxRec, ESPN and official promoter/governing body sources; field-level citations",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Five most recent identified professional boxing appearances; unknown individual subfields null."
+     },
+     "avg_fight_time": null,
+     "finish_ko_tko_pct": {
+      "value": 95.83,
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Official KO wins / professional wins (includes TKO where included in source KO total)",
+      "numerator": 23,
+      "denominator": 24
+     },
+     "finish_submission_pct": null,
+     "significant_strikes_landed_per_min": null,
+     "ko_ratio_pct": {
+      "value": 85.19,
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "KO wins / W+L+D; excludes NC",
+      "numerator": 23,
+      "denominator": 27
+     },
+     "takedowns_per_15_min": null,
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 77.95,
+      "source": "BoxRec wiki",
+      "url": "https://boxrec.com/wiki/index.php/Daniel_Dubois",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Converted source reach 198 cm to inches"
+     },
+     "age_years": {
+      "value": 29,
+      "source": "Queensberry bio DOB 1997-09-06; computed age",
+      "url": "https://queensberry.co.uk/pages/daniel-dubois",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "weight_class": {
+      "value": "Heavyweight",
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "opponent": {
+      "value": "Joseph Parker",
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     }
+    },
+    "Joseph Parker": {
+     "record": {
+      "value": "36-4-0",
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "note": "W-L-D; no contests excluded. NC count not independently confirmed."
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": {
+         "value": "Fabio Wardley",
+         "source": "BoxRec wiki + Queensberry announced event/date",
+         "url": "https://queensberry.co.uk/pages/joseph-parker-vs-fabio-wardley-all-or-nothing",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "L",
+         "source": "BoxRec wiki + Queensberry announced event/date",
+         "url": "https://queensberry.co.uk/pages/joseph-parker-vs-fabio-wardley-all-or-nothing",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "KO/TKO (promoter lists KO)",
+         "source": "Queensberry Wardley official opponent history",
+         "url": "https://queensberry.co.uk/pages/fabio-wardley",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 11,
+         "source": "Queensberry Wardley official opponent history",
+         "url": "https://queensberry.co.uk/pages/fabio-wardley",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2025-10-25",
+         "source": "BoxRec wiki + Queensberry announced event/date",
+         "url": "https://queensberry.co.uk/pages/joseph-parker-vs-fabio-wardley-all-or-nothing",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Martin Bakole",
+         "source": "Queensberry",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Queensberry",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "stoppage",
+         "source": "WBA official result",
+         "url": "https://www.wbaboxing.com/boxing-news/bivol-vs-beterbiev-skill-over-power",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 2,
+         "source": "WBA official result",
+         "url": "https://www.wbaboxing.com/boxing-news/bivol-vs-beterbiev-skill-over-power",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2025-02-22",
+         "source": "WBA boxer history",
+         "url": "https://www.wbaboxing.com/wba-boxer-profile?id=2983",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Zhilei Zhang",
+         "source": "Queensberry",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Queensberry",
+         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "MD",
+         "source": "WBA ratings movements official document",
+         "url": "https://www.wbaboxing.com/wp-content/uploads/2024/04/WBA-Ratings-movements-as-of-March-2024.pdf#page=1",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "WBA ratings movements official document",
+         "url": "https://www.wbaboxing.com/wp-content/uploads/2024/04/WBA-Ratings-movements-as-of-March-2024.pdf#page=1",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2024-03-08",
+         "source": "WBA ratings movements official document",
+         "url": "https://www.wbaboxing.com/wp-content/uploads/2024/04/WBA-Ratings-movements-as-of-March-2024.pdf#page=1",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Deontay Wilder",
+         "source": "BoxRec wiki",
+         "url": "https://boxrec.com/wiki/index.php/Joseph_Parker",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "BoxRec wiki",
+         "url": "https://boxrec.com/wiki/index.php/Joseph_Parker",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "Matchroom official event",
+         "url": "https://www.matchroomboxing.com/events/joshua-vs-wallin/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": null,
+        "date": {
+         "value": "2023-12-23",
+         "source": "Matchroom official event",
+         "url": "https://www.matchroomboxing.com/events/joshua-vs-wallin/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Simon Kean",
+         "source": "Top Rank official highlights",
+         "url": "https://www.youtube.com/watch?v=okkEOspj9MM",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Top Rank official highlights",
+         "url": "https://www.youtube.com/watch?v=okkEOspj9MM",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "KO",
+         "source": "Top Rank official highlights",
+         "url": "https://www.youtube.com/watch?v=okkEOspj9MM",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "round": {
+         "value": 3,
+         "source": "Top Rank official highlights",
+         "url": "https://www.youtube.com/watch?v=okkEOspj9MM",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "date": {
+         "value": "2023-10-28",
+         "source": "Top Rank official highlights",
+         "url": "https://www.youtube.com/watch?v=okkEOspj9MM",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       }
+      ],
+      "source": "BoxRec, ESPN and official promoter/governing body sources; field-level citations",
+      "url": "https://queensberry.co.uk/pages/joseph-parker-vs-fabio-wardley-all-or-nothing",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Five most recent identified professional boxing appearances; unknown individual subfields null."
+     },
+     "avg_fight_time": null,
+     "finish_ko_tko_pct": {
+      "value": 66.67,
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Official KO wins / professional wins (includes TKO where included in source KO total)",
+      "numerator": 24,
+      "denominator": 36
+     },
+     "finish_submission_pct": null,
+     "significant_strikes_landed_per_min": null,
+     "ko_ratio_pct": {
+      "value": 60,
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "KO wins / W+L+D; excludes NC",
+      "numerator": 24,
+      "denominator": 40
+     },
+     "takedowns_per_15_min": null,
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 75.98,
+      "source": "BoxRec wiki",
+      "url": "https://boxrec.com/wiki/index.php/Joseph_Parker",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Converted source reach 193 cm to inches"
+     },
+     "age_years": {
+      "value": 34,
+      "source": "WBO fighter profile DOB 1992-01-09, age computed on capture date",
+      "url": "https://wboboxing.com/fighter-profile/joseph-parker/",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "weight_class": {
+      "value": "Heavyweight",
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "opponent": {
+      "value": "Daniel Dubois",
+      "source": "Queensberry promoter",
+      "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog/dubois-and-parker-clash-in-new-year-s-retribution-live-on-dazn",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     }
+    }
+   }
+  },
+  {
+   "event": "Ryan Garcia v Teofimo Lopez",
+   "sport": "Boxing",
+   "start_aedt": "2027-02-07T15:00:00+11:00",
+   "fighters": {
+    "Ryan Garcia": {
+     "record": {
+      "value": "26-2-0",
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "note": "W-L-D; no contests excluded. One NC reported by WBC."
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": {
+         "value": "Conor Benn",
+         "source": "WBC fight summary + official UFC event results",
+         "url": "https://wbc-ukraine.com/en/fights/ryan-garcia-vs-teofimo-lopez/",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "WBC fight summary + official UFC event results",
+         "url": "https://wbc-ukraine.com/en/fights/ryan-garcia-vs-teofimo-lopez/",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "TKO",
+         "source": "WBC fight summary + official UFC event results",
+         "url": "https://wbc-ukraine.com/en/fights/ryan-garcia-vs-teofimo-lopez/",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "round": {
+         "value": 2,
+         "source": "WBC fight summary + official UFC event results",
+         "url": "https://wbc-ukraine.com/en/fights/ryan-garcia-vs-teofimo-lopez/",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "date": {
+         "value": "2026-09-12",
+         "source": "WBC fight summary + official UFC event results",
+         "url": "https://wbc-ukraine.com/en/fights/ryan-garcia-vs-teofimo-lopez/",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Mario Barrios",
+         "source": "WBC fight summary",
+         "url": "https://wbc-ukraine.com/en/fights/ryan-garcia-vs-teofimo-lopez/",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "MGM venue press release",
+         "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "MGM venue press release",
+         "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": null,
+        "date": {
+         "value": "2026-02-21",
+         "source": "MGM venue press release",
+         "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Rolando Romero",
+         "source": "Matchroom official event",
+         "url": "https://www.matchroomboxing.com/events/garcia-vs-romero/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "result": {
+         "value": "L",
+         "source": "WBA official result",
+         "url": "https://www.wbaboxing.com/boxing-news/rolly-romero-rules-times-square",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "WBA official result",
+         "url": "https://www.wbaboxing.com/boxing-news/rolly-romero-rules-times-square",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "Premier Boxing Champions official fighter history",
+         "url": "https://www.premierboxingchampions.com/fighters/570157",
+         "captured_at": "2027-01-01T18:34:33+11:00"
+        },
+        "date": {
+         "value": "2025-05-02",
+         "source": "Matchroom official event",
+         "url": "https://www.matchroomboxing.com/events/garcia-vs-romero/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Devin Haney",
+         "source": "Golden Boy fighter profile",
+         "url": "https://www.goldenboy.com/fighter-profile/ryan-garcia/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "result": {
+         "value": "NC",
+         "source": "WBC official activity report",
+         "url": "https://wbcboxing.com/en/wbc-report-2024-first-semester/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "No contest",
+         "source": "WBC official activity report",
+         "url": "https://wbcboxing.com/en/wbc-report-2024-first-semester/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": null,
+        "date": {
+         "value": "2024-04-20",
+         "source": "WBC official activity report",
+         "url": "https://wbcboxing.com/en/wbc-report-2024-first-semester/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "notes": "NC from WBC record/independent reporting, not counted as win."
+       },
+       {
+        "opponent": {
+         "value": "Oscar Duarte",
+         "source": "Golden Boy official event and fighter profile",
+         "url": "https://www.goldenboy.com/the-event/december-2-garcia-vs-duarte/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Golden Boy official event and fighter profile",
+         "url": "https://www.goldenboy.com/the-event/december-2-garcia-vs-duarte/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "TKO (promoter terminology)",
+         "source": "Golden Boy official event and fighter profile",
+         "url": "https://www.goldenboy.com/the-event/december-2-garcia-vs-duarte/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 8,
+         "source": "Golden Boy official event and fighter profile",
+         "url": "https://www.goldenboy.com/the-event/december-2-garcia-vs-duarte/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2023-12-02",
+         "source": "Golden Boy official event and fighter profile",
+         "url": "https://www.goldenboy.com/the-event/december-2-garcia-vs-duarte/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       }
+      ],
+      "source": "BoxRec, ESPN and official promoter/governing body sources; field-level citations",
+      "url": "https://wbc-ukraine.com/en/fights/ryan-garcia-vs-teofimo-lopez/",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Five most recent identified professional boxing appearances; unknown individual subfields null."
+     },
+     "avg_fight_time": null,
+     "finish_ko_tko_pct": {
+      "value": 80.77,
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Official KO wins / professional wins (includes TKO where included in source KO total)",
+      "numerator": 21,
+      "denominator": 26
+     },
+     "finish_submission_pct": null,
+     "significant_strikes_landed_per_min": null,
+     "ko_ratio_pct": {
+      "value": 72.41,
+      "source": "WBC fighter profile",
+      "url": "https://wbcboxing.com/en/boxer/ryan-garcia/",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "KO wins / all pro bouts including 1 NC",
+      "numerator": 21,
+      "denominator": 29
+     },
+     "takedowns_per_15_min": null,
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 70.08,
+      "source": "WBC",
+      "url": "https://wbcboxing.com/en/boxer/ryan-garcia/",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Converted source reach 178 cm to inches"
+     },
+     "age_years": {
+      "value": 28,
+      "source": "WBC DOB 1998-08-08; computed age",
+      "url": "https://wbcboxing.com/en/boxer/ryan-garcia/",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight (147 lb)",
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "opponent": {
+      "value": "Teofimo Lopez",
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     }
+    },
+    "Teofimo Lopez": {
+     "record": {
+      "value": "23-2-0",
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "note": "W-L-D; no contests excluded. NC count not independently confirmed."
+     },
+     "last5": {
+      "value": [
+       {
+        "opponent": {
+         "value": "Rolando Romero",
+         "source": "WBA official report",
+         "url": "https://www.wbaboxing.com/boxing-news/teofimo-lopez-conquers-las-vegas-against-rolly-romero",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "WBA official report",
+         "url": "https://www.wbaboxing.com/boxing-news/teofimo-lopez-conquers-las-vegas-against-rolly-romero",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "method": {
+         "value": "MD",
+         "source": "WBA official report",
+         "url": "https://www.wbaboxing.com/boxing-news/teofimo-lopez-conquers-las-vegas-against-rolly-romero",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "WBA official report",
+         "url": "https://www.wbaboxing.com/boxing-news/teofimo-lopez-conquers-las-vegas-against-rolly-romero",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "date": {
+         "value": "2026-08-22",
+         "source": "WBA official report",
+         "url": "https://www.wbaboxing.com/boxing-news/teofimo-lopez-conquers-las-vegas-against-rolly-romero",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Shakur Stevenson",
+         "source": "BoxRec wiki",
+         "url": "https://boxrec.com/wiki/index.php/Teofimo_Lopez",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "L",
+         "source": "WBO official monthly report",
+         "url": "https://wboboxing.com/wp-content/uploads/2026/02/2601-Explanations-January-2026-.pdf#page=8",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "WBO official monthly report",
+         "url": "https://wboboxing.com/wp-content/uploads/2026/02/2601-Explanations-January-2026-.pdf#page=8",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "WBO official monthly report",
+         "url": "https://wboboxing.com/wp-content/uploads/2026/02/2601-Explanations-January-2026-.pdf#page=8",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2026-01-31",
+         "source": "WBO official monthly report",
+         "url": "https://wboboxing.com/wp-content/uploads/2026/02/2601-Explanations-January-2026-.pdf#page=8",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Arnold Barboza Jr",
+         "source": "WBA official profile",
+         "url": "https://www.wbaboxing.com/wba-boxer-profile?id=4994",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Matchroom official event announcement",
+         "url": "https://www.matchroomboxing.com/news/the-ring-6-teofimo-shakur-set-for-january-showdown-in-new-york/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "Matchroom official event announcement",
+         "url": "https://www.matchroomboxing.com/news/the-ring-6-teofimo-shakur-set-for-january-showdown-in-new-york/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "WBO official monthly report",
+         "url": "https://wboboxing.com/wp-content/uploads/2026/01/2509-Explanations-September-2025-1.pdf#page=8",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2025-05-02",
+         "source": "Matchroom official event",
+         "url": "https://www.matchroomboxing.com/events/garcia-vs-romero/",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Steve Claggett",
+         "source": "WBA official profile",
+         "url": "https://www.wbaboxing.com/wba-boxer-profile?id=4994",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Top Rank official event result",
+         "url": "https://toprank.com/events/teofimo-vs-claggett",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "Top Rank official event result",
+         "url": "https://toprank.com/events/teofimo-vs-claggett",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "WBO official monthly report",
+         "url": "https://wboboxing.com/wp-content/uploads/2026/01/2509-Explanations-September-2025-1.pdf#page=8",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2024-06-29",
+         "source": "Top Rank official event result",
+         "url": "https://toprank.com/events/teofimo-vs-claggett",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       },
+       {
+        "opponent": {
+         "value": "Jamaine Ortiz",
+         "source": "WBA official profile",
+         "url": "https://www.wbaboxing.com/wba-boxer-profile?id=4994",
+         "captured_at": "2027-01-01T18:31:04+11:00"
+        },
+        "result": {
+         "value": "W",
+         "source": "Top Rank official event result",
+         "url": "https://toprank.com/events/teofimo-vs-ortiz",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "method": {
+         "value": "UD",
+         "source": "Top Rank official event result",
+         "url": "https://toprank.com/events/teofimo-vs-ortiz",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "round": {
+         "value": 12,
+         "source": "WBO official monthly report",
+         "url": "https://wboboxing.com/wp-content/uploads/2026/01/2509-Explanations-September-2025-1.pdf#page=8",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        },
+        "date": {
+         "value": "2024-02-08",
+         "source": "Top Rank official event result",
+         "url": "https://toprank.com/events/teofimo-vs-ortiz",
+         "captured_at": "2027-01-01T18:33:21+11:00"
+        }
+       }
+      ],
+      "source": "BoxRec, ESPN and official promoter/governing body sources; field-level citations",
+      "url": "https://www.wbaboxing.com/boxing-news/teofimo-lopez-conquers-las-vegas-against-rolly-romero",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Five most recent identified professional boxing appearances; unknown individual subfields null."
+     },
+     "avg_fight_time": {
+      "value": "36:00",
+      "source": "Computed from WBO and WBA fight history",
+      "url": "https://wboboxing.com/wp-content/uploads/2026/02/2601-Explanations-January-2026-.pdf#page=8",
+      "captured_at": "2027-01-01T18:33:21+11:00",
+      "scope": "latest five completed professional bouts; five 12-round decisions, 3 minutes per round, excluding breaks",
+      "denominator": 5
+     },
+     "finish_ko_tko_pct": {
+      "value": 56.52,
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Official KO wins / professional wins (includes TKO where included in source KO total)",
+      "numerator": 13,
+      "denominator": 23
+     },
+     "finish_submission_pct": null,
+     "significant_strikes_landed_per_min": null,
+     "ko_ratio_pct": {
+      "value": 52,
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "KO wins / W+L+D; excludes NC",
+      "numerator": 13,
+      "denominator": 25
+     },
+     "takedowns_per_15_min": null,
+     "takedown_accuracy_pct": null,
+     "reach_inches": {
+      "value": 68.5,
+      "source": "BoxRec wiki",
+      "url": "https://boxrec.com/wiki/index.php/Teofimo_Lopez",
+      "captured_at": "2027-01-01T18:31:04+11:00",
+      "scope": "Converted source reach 174 cm to inches"
+     },
+     "age_years": {
+      "value": 29,
+      "source": "WBA DOB 1997-07-30; computed age",
+      "url": "https://www.wbaboxing.com/wba-boxer-profile?id=4994",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "weight_class": {
+      "value": "Welterweight (147 lb)",
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     },
+     "opponent": {
+      "value": "Ryan Garcia",
+      "source": "MGM official venue press release",
+      "url": "https://newsroom.mgmresorts.com/press-releases?item=123080",
+      "captured_at": "2027-01-01T18:31:04+11:00"
+     }
+    }
+   }
+  }
+ ]
+}

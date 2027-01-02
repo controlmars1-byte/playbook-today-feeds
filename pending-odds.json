@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:26:23.100Z",
+  "updatedAt": "2027-01-02T06:37:29.291Z",
   "items": [
     {
       "id": "afl-8068-12870-hitouts",
@@ -24000,34 +24000,6 @@
       "firstSeenAt": "2027-01-02T03:39:06.827Z",
       "side": "over",
       "offseason": true
-    },
-    {
-      "id": "h2h:tennis-h2h-uc-2027-01-02-lindanoskova-mariasakkari-player-0",
-      "sport": "tennis",
-      "game": "Linda Nosková vs Maria Sakkari",
-      "player": "Linda Nosková",
-      "market": "Moneyline",
-      "line": null,
-      "tipoff": "2027-01-02T06:30:00.000Z",
-      "missing": [
-        "odds"
-      ],
-      "firstSeenAt": "2027-01-02T03:39:06.827Z",
-      "side": "over"
-    },
-    {
-      "id": "h2h:tennis-h2h-uc-2027-01-02-lindanoskova-mariasakkari-player-1",
-      "sport": "tennis",
-      "game": "Linda Nosková vs Maria Sakkari",
-      "player": "Maria Sakkari",
-      "market": "Moneyline",
-      "line": null,
-      "tipoff": "2027-01-02T06:30:00.000Z",
-      "missing": [
-        "odds"
-      ],
-      "firstSeenAt": "2027-01-02T03:39:06.827Z",
-      "side": "over"
     },
     {
       "id": "h2h:tennis-h2h-uc-2027-01-02-benshelton-alexandershevchenko-prop-4",

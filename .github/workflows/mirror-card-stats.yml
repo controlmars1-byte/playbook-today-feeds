@@ -1,0 +1,50 @@
+name: Mirror cached Props statistics
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mirror-card-stats
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update statistics from the permanent card cache
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request
+          from pathlib import Path
+
+          def run(*args, check=True):
+              return subprocess.run(args, check=check)
+
+          req=urllib.request.Request('https://playbook-card-cache.controlmars1.workers.dev/cards/nba-stats.json',headers={'User-Agent':'PlaybookStatsMirror/1.0'})
+          with urllib.request.urlopen(req,timeout=30) as r:
+              data=json.load(r)
+          if data.get('schema')!='pb-display-stats/v1' or not isinstance(data.get('players'),dict) or not data['players']:
+              raise SystemExit('Invalid statistics; existing file retained')
+          text=json.dumps(data,ensure_ascii=False,separators=(',',':'))
+          bad=re.compile(r'\b(?:sportsbet|bet365|pointsbet|dabble|ladbrokes|draftkings|fanduel|court kingz)\b|archive-read-secret|BALLDONTLIE_API_KEY',re.I)
+          if bad.search(text):
+              raise SystemExit('Public data contains disallowed text')
+          run('git','config','user.name','github-actions[bot]')
+          run('git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+          path=Path('cards/nba-stats.json')
+          for attempt in range(4):
+              run('git','fetch','origin','main')
+              run('git','reset','--hard','origin/main')
+              if path.exists() and json.loads(path.read_text())==data:
+                  print('Statistics unchanged')
+                  break
+              path.write_text(text)
+              run('git','add','cards/nba-stats.json')
+              run('git','commit','-m','Update cached player statistics')
+              if run('git','push','origin','HEAD:main',check=False).returncode==0:
+                  break
+          else:
+              raise SystemExit('Could not push statistics')
+          PY

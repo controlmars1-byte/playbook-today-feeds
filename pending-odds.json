@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:54:54.849Z",
+  "updatedAt": "2027-01-02T10:17:35.491Z",
   "items": [
     {
       "id": "afl-8068-12870-hitouts",
@@ -24000,21 +24000,6 @@
       "firstSeenAt": "2027-01-02T03:39:06.827Z",
       "side": "over",
       "offseason": true
-    },
-    {
-      "id": "h2h:tennis-h2h-uc-2027-01-02-benshelton-alexandershevchenko-prop-4",
-      "sport": "tennis",
-      "game": "Ben Shelton vs Alexander Shevchenko",
-      "player": "Ben Shelton",
-      "market": "To Win a Set",
-      "line": null,
-      "tipoff": "2027-01-02T10:10:00.000Z",
-      "missing": [
-        "odds",
-        "line"
-      ],
-      "firstSeenAt": "2027-01-02T03:39:06.827Z",
-      "side": "over"
     },
     {
       "id": "soccer-seriea-soccer-seriea-186437-assists",
